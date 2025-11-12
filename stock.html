@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Control de Stock</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<h1>📦 Control de Stock</h1>
+
+
+<section class="formulario">
+<select id="cultivoSelect"></select>
+<input id="cantidad" type="number" placeholder="Cantidad cosechada">
+<button onclick="guardarStock()">Registrar</button>
+</section>
+
+
+<h2>Stock actual</h2>
+<ul id="listaStock"></ul>
+
+<button class="volver" onclick="window.location.href='index.html'">⬅️ Volver</button>
+
+<script src="app.js"></script>
+</body>
+</html>

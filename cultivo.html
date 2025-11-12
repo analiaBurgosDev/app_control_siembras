@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Registro de Cultivos</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<h1>🌾 Registro de Cultivos</h1>
+
+
+<section class="formulario">
+<input id="nombre" placeholder="Nombre del cultivo">
+<input id="fecha_siembra" type="date">
+<input id="superficie" type="number" placeholder="Superficie (m²)">
+<input id="fecha_cosecha" type="date" placeholder="Fecha de cosecha (opcional)">
+<button onclick="guardarCultivo()">Guardar</button>
+</section>
+
+
+<h2>Cultivos registrados</h2>
+<ul id="listaCultivos"></ul>
+
+<button class="volver" onclick="window.location.href='index.html'">⬅️ Volver</button>
+
+<script src="app.js"></script>
+</body>
+</html>
